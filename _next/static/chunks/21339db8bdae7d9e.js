@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,88709,e=>{"use strict";var g=e.i(82568);e.s([],11797);let i=(0,g.registerPlugin)("EdgeToEdge",{});e.s(["EdgeToEdge",()=>i],42088),e.i(42088),e.i(11797),e.s(["EdgeToEdge",()=>i],88709)}]);
